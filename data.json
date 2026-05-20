@@ -1,0 +1,195 @@
+[
+  {
+    "category": "Society & Culture",
+    "id": "622a1c367cc59eab6f950134",
+    "correctAnswer": "Oedipus",
+    "incorrectAnswers": [
+      "Jason",
+      "Hercules",
+      "Perseus"
+    ],
+    "question": "In Greek mythology, who solved the riddle of the Sphinx?",
+    "tags": [
+      "society_and_culture"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "Society & Culture",
+    "id": "622a1c367cc59eab6f9503b2",
+    "correctAnswer": "Bethlehem",
+    "incorrectAnswers": [
+      "Jerusalem",
+      "Jericho",
+      "Nazareth"
+    ],
+    "question": "Which city is believed to be the birthplace of Jesus of Nazareth?",
+    "tags": [
+      "society_and_culture"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "History",
+    "id": "622a1c367cc59eab6f95037b",
+    "correctAnswer": "Henry II",
+    "incorrectAnswers": [
+      "William I",
+      "Richard III",
+      "Henry VIII"
+    ],
+    "question": "Who Said \"Will No-One Rid Me Of This Turbulent Priest\"?",
+    "tags": [
+      "history"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "Society & Culture",
+    "id": "6262af424b176d54800e3db9",
+    "correctAnswer": "I don't care",
+    "incorrectAnswers": [
+      "Interdependent carers",
+      "In da crew",
+      "I'm doing crap"
+    ],
+    "question": "If someone typed the letters 'IDC' in a message, what would they mean?",
+    "tags": [
+      "the_internet",
+      "initials",
+      "society_and_culture"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "History",
+    "id": "639ae34b929b90846f2fc8c2",
+    "correctAnswer": "Nahuatl",
+    "incorrectAnswers": [
+      "Mayan",
+      "Mixtec",
+      "Otomi"
+    ],
+    "question": "What was the primary language of the Aztecs?",
+    "tags": [
+      "history",
+      "aztecs",
+      "language"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "Society & Culture",
+    "id": "622a1c3b7cc59eab6f9516fc",
+    "correctAnswer": "John Lennon",
+    "incorrectAnswers": [
+      "Muhammad Ali",
+      "Josef Stalin",
+      "Geri Halliwell"
+    ],
+    "question": "Who caused outrage with the quote 'We are more popular than Jesus now'?",
+    "tags": [
+      "society_and_culture",
+      "people",
+      "quotes"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "General Knowledge",
+    "id": "6463398e01d576cfac3aa38e",
+    "correctAnswer": "Lone Wolf",
+    "incorrectAnswers": [
+      "Black Sheep",
+      "Han Solo",
+      "Alpha Male"
+    ],
+    "question": "What is the term for a canis lupus that prefers to live independent of others or leaves its pack?",
+    "tags": [
+      "animals",
+      "words",
+      "general_knowledge"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "General Knowledge",
+    "id": "622a1c377cc59eab6f95044e",
+    "correctAnswer": "His System Of Wind Force Indicators",
+    "incorrectAnswers": [
+      "Being the first person to circumnavigate the globe alone",
+      "Discovering Hawaii",
+      "Surviving adrift at sea for 2 weeks"
+    ],
+    "question": "For what is the eighteenth and nineteenth century sailor Sir Francis Beaufort best remembered?",
+    "tags": [
+      "general_knowledge"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "Science",
+    "id": "645fcc90541c4d4fc8cf30a2",
+    "correctAnswer": "Helium",
+    "incorrectAnswers": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide"
+    ],
+    "question": "In modern non-rigid airships, what gas replaced the explosive hydrogen gas used in past airships?",
+    "tags": [
+      "technology",
+      "science",
+      "aviation"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "hard",
+    "regions": [],
+    "isNiche": false
+  },
+  {
+    "category": "Society & Culture",
+    "id": "622a1c3b7cc59eab6f95173f",
+    "correctAnswer": "Mini",
+    "incorrectAnswers": [
+      "Beetle",
+      "Porsche 911",
+      "E-Type"
+    ],
+    "question": "Which iconic car did Austin And Morris launch in 1959?",
+    "tags": [
+      "motoring",
+      "business",
+      "1950's",
+      "society_and_culture"
+    ],
+    "type": "Multiple Choice",
+    "difficulty": "medium",
+    "regions": [],
+    "isNiche": false
+  }
+]
